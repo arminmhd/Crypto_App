@@ -1,0 +1,31 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Flutter: Create New Project with Gradle 8.10.0 (AGP 8.6.0 & Kotlin 1.9.24)",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "${workspaceFolder}/flutter_create_custom.ps1",
+        "-ProjectName",
+        "${input:projectName}"
+      ],
+      "problemMatcher": [],
+      "group": {
+        "kind": "build",
+        "isDefault": false
+      }
+    }
+  ],
+  "inputs": [
+    {
+      "id": "projectName",
+      "type": "promptString",
+      "description": "پروژه جدید Flutter بسازید",
+      "prompt": "نام پروژه را وارد کنید (مثال: my_new_app):"
+    }
+  ]
+}

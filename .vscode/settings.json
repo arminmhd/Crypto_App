@@ -1,0 +1,33 @@
+{
+  "[dart]": {
+    "editor.defaultFormatter": "Dart-Code.dart-code",
+    "editor.formatOnSave": true,
+    "editor.formatOnPaste": true
+  },
+  "dart.flutterSdkPaths": [
+    "${env:FLUTTER_HOME}",
+    "C:\\src\\flutter",
+    "C:\\flutter",
+    "C:\\Users\\armin\\flutter"
+  ],
+  "dart.sdkPath": "${env:DART_HOME}",
+  "dart.allowAnalytics": false,
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "flutter.debugShowCheckedModeBanner": false,
+  "flutter.showWebServerDevice": false,
+  "files.exclude": {
+    "**/.git": true,
+    "**/.gradle": true,
+    "**/build": true,
+    "**/.dart_tool": true,
+    "**/node_modules": true
+  },
+  "search.exclude": {
+    "**/.dart_tool": true,
+    "**/build": true,
+    "**/.gradle": true
+  },
+  "dart.lineLength": 80
+}
